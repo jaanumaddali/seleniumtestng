@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-29T05:59:47 UTC" name="Default suite" finished-at="2026-01-29T05:59:49 UTC" duration-ms="2622">
+    <groups>
+    </groups>
+    <test started-at="2026-01-29T05:59:47 UTC" name="Default test" finished-at="2026-01-29T05:59:49 UTC" duration-ms="2622">
+      <class name="extentreport.extentreportdemo">
+        <test-method is-config="true" signature="starttest()[pri:0, instance:extentreport.extentreportdemo@1aafa419]" started-at="2026-01-29T05:59:47 UTC" name="starttest" finished-at="2026-01-29T05:59:47 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- starttest -->
+        <test-method signature="extenttest()[pri:0, instance:extentreport.extentreportdemo@1aafa419]" started-at="2026-01-29T05:59:47 UTC" name="extenttest" finished-at="2026-01-29T05:59:49 UTC" duration-ms="2308" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- extenttest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:extentreport.extentreportdemo@1aafa419]" started-at="2026-01-29T05:59:49 UTC" name="teardown" finished-at="2026-01-29T05:59:49 UTC" duration-ms="206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- extentreport.extentreportdemo -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
